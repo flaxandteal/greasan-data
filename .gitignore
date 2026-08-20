@@ -1,0 +1,13 @@
+# Bundles are distributed as GitHub Release assets, never committed to the tree.
+# This guards against accidentally staging a multi-MB head zip or tarball.
+*.zip
+*.tar
+*.tar.gz
+*.tar.zst
+*.parquet
+*.sqlite
+
+# Local scratch
+/tmp/
+*.log
+.DS_Store
